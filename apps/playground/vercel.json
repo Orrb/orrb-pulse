@@ -1,5 +1,5 @@
 {
   "installCommand": "cd ../.. && npm install",
   "buildCommand": "cd ../.. && npm run storybook:build",
-  "outputDirectory": "apps/playground/storybook-web-dist"
+  "outputDirectory": "storybook-web-dist"
 }
