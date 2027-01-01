@@ -1,0 +1,2856 @@
+{
+  "scope": "Public reference components and top-level reusable directory patterns. A name match is not web API compatibility.",
+  "publicExports": [
+    {
+      "scope": "Web Pulse",
+      "reference": "AdaptiveMenu",
+      "component": "AdaptiveMenu",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/AdaptiveMenu"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Arrow",
+      "component": "Arrow",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Arrow"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Avatar",
+      "component": "Avatar",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Avatar"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Backdrop",
+      "component": "Backdrop",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/foundations.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Backdrop"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Badge",
+      "component": "Badge",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Badge"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Box",
+      "component": "Box",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/foundations.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Box"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Button",
+      "component": "Button",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/actions.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Button"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Checkbox",
+      "component": "Checkbox",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/inputs.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Checkbox"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "GradientButton",
+      "component": "GradientButton",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/actions.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/GradientButton"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Chip",
+      "component": "Chip",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Chip"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "CloseButton",
+      "component": "CloseButton",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/actions.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/CloseButton"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "CssBaseline",
+      "component": "CssBaseline",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/CssBaseline"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Divider",
+      "component": "Divider",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/foundations.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Divider"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "ExpandCollapse",
+      "component": "ExpandCollapse",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/ExpandCollapse"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "FormControl",
+      "component": "FormControl",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/FormControl"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "FormControlLabel",
+      "component": "FormControlLabel",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/FormControlLabel"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "FormLabel",
+      "component": "FormLabel",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: Label",
+      "referenceModule": "./components/atoms/FormLabel"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Grid",
+      "component": "Grid",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/foundations.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Grid"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "HelperText",
+      "component": "HelperText",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/foundations.tsx",
+      "implementation": "shared alias: Caption",
+      "referenceModule": "./components/atoms/HelperText"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "IconButton",
+      "component": "IconButton",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/actions.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/IconButton"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "InlineEdit",
+      "component": "InlineEdit",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/InlineEdit"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "LinearProgress",
+      "component": "LinearProgress",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Progressbar"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Link",
+      "component": "Link",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/foundations.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Link"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "ListItem",
+      "component": "ListItem",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/ListItem/ListItem"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Loader",
+      "component": "Loader",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Loader"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Marker",
+      "component": "Marker",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Marker/Marker"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Menu",
+      "component": "Menu",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: AdaptiveMenu",
+      "referenceModule": "./components/atoms/Menu"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "MenuItem",
+      "component": "MenuItem",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/MenuItem"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Radio",
+      "component": "Radio",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: RadioButton",
+      "referenceModule": "./components/atoms/Radio"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Region",
+      "component": "Region",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: Box",
+      "referenceModule": "./components/atoms/Region"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Slider",
+      "component": "Slider",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/inputs.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Slider"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Stack",
+      "component": "Stack",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/foundations.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Stack"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Tab",
+      "component": "Tab",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Tab"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Switch",
+      "component": "Switch",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/inputs.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/Switch"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "TextArea",
+      "component": "TextArea",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/inputs.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/TextArea"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "TextField",
+      "component": "TextField",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/TextField"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "ThemeProvider",
+      "component": "ThemeProvider",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/ThemeProvider"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "ToggleButton",
+      "component": "ToggleButton",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/actions.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/ToggleButton"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Typography",
+      "component": "Typography",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: Text",
+      "referenceModule": "./components/atoms/Typography"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "List",
+      "component": "List",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/atoms/List/List"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Accordion",
+      "component": "Accordion",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/Accordion"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "AccordionGroup",
+      "component": "AccordionGroup",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/AccordionGroup"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "AutoComplete",
+      "component": "AutoComplete",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/inputs.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/AutoComplete"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "AutoCompleteWithActionButton",
+      "component": "AutoCompleteWithActionButton",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/AutoCompleteWithActionButton/AutoCompleteWithActionButton"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "AvatarGroup",
+      "component": "AvatarGroup",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/AvatarGroup"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Breadcrumbs",
+      "component": "Breadcrumbs",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/Breadcrumbs"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "ButtonGroup",
+      "component": "ButtonGroup",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/actions.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/ButtonGroup"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Calendar",
+      "component": "Calendar",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/scheduling.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/Calendar"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "CanvasActions",
+      "component": "CanvasActions",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/CanvasActions"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Carousel",
+      "component": "Carousel",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/Carousel"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "CarouselPagination",
+      "component": "CarouselPagination",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/CarouselPagination"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "CheckboxGroup",
+      "component": "CheckboxGroup",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/inputs.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/CheckboxGroup"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "CodeSnippet",
+      "component": "CodeSnippet",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/CodeSnippet"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "ColorSelector",
+      "component": "ColorSelector",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/ColorSelector"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "CustomTabPanel",
+      "component": "CustomTabPanel",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/Tabs/CustomTabPanel"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "DataGridToolbar",
+      "component": "DataGridToolbar",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/DataGridToolbar"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "DatePicker",
+      "component": "DatePicker",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/scheduling.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/DatePicker"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "DateTimePicker",
+      "component": "DateTimePicker",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/scheduling.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/DateTimePicker"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "EventCard",
+      "component": "EventCard",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/EventCard"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Fieldset",
+      "component": "Fieldset",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/inputs.tsx",
+      "implementation": "shared alias: FormSection",
+      "referenceModule": "./components/molecules/Fieldset/Fieldset"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "FileUploader",
+      "component": "FileUploader",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/media-location.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/FileUploader"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Highlighter",
+      "component": "Highlighter",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/HighLighter"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "LinearProgressWithLabel",
+      "component": "LinearProgressWithLabel",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/ProgressbarWithLabel"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Modal",
+      "component": "Modal",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/overlays.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/Modal"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "ModalFloatingPanel",
+      "component": "ModalFloatingPanel",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: Popper",
+      "referenceModule": "./components/molecules/Modal"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "NavigationRail",
+      "component": "NavigationRail",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/navigation.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/NavigationRail"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Notification",
+      "component": "Notification",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/Notification"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Pagination",
+      "component": "Pagination",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/Pagination"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "PhoneNumber",
+      "component": "PhoneNumber",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: PhoneNumberInput",
+      "referenceModule": "./components/molecules/PhoneNumber"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Popover",
+      "component": "Popover",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/additions.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/Popover"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Popper",
+      "component": "Popper",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "@mui/material/Popper"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "RadioGroup",
+      "component": "RadioGroup",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/inputs.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/RadioGroup"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "RichTextViewer",
+      "component": "RichTextViewer",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/additions.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/RichTextViewer"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "RichTextEditor",
+      "component": "RichTextEditor",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-workflows.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/RichTextEditor"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Search",
+      "component": "Search",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: SearchInput",
+      "referenceModule": "./components/molecules/Search"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Select",
+      "component": "Select",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/overlays.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/Select"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "SelectWithActionButton",
+      "component": "SelectWithActionButton",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/SelectWithActionButton/SelectWithActionButton"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "SideNav",
+      "component": "SideNav",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/SideNav/SideNav"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "SliderWithLabel",
+      "component": "SliderWithLabel",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/SliderWithLabel"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Status",
+      "component": "Status",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/Status"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "StatusChip",
+      "component": "StatusChip",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/StatusChip"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Stepper",
+      "component": "Stepper",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/navigation.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/Stepper"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "StyledButtonGroup",
+      "component": "StyledButtonGroup",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/ButtonGroup/StyledButtonGroup"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Drawer",
+      "component": "Drawer",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: Popper",
+      "referenceModule": "./components/organisms/ZoomSelect/StyledZoomSelect"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "SwitchWithLabel",
+      "component": "SwitchWithLabel",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/inputs.tsx",
+      "implementation": "shared alias: Switch",
+      "referenceModule": "./components/molecules/SwitchWithLabel"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Tabs",
+      "component": "Tabs",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/navigation.tsx",
+      "implementation": "shared alias: SegmentedControl",
+      "referenceModule": "./components/molecules/Tabs"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "TallyCounter",
+      "component": "TallyCounter",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: Counter",
+      "referenceModule": "./components/molecules/TallyCounter"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "TimePicker",
+      "component": "TimePicker",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/scheduling.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/TimePicker"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "ToggleButtonGroup",
+      "component": "ToggleButtonGroup",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/actions.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/ToggleButtonGroup"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Tooltip",
+      "component": "Tooltip",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/overlays.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/Tooltip"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "TransferList",
+      "component": "TransferList",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/TransferList"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "TreeView",
+      "component": "TreeView",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/TreeView"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "VersionCard",
+      "component": "VersionCard",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/VersionCard"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "ZoomControl",
+      "component": "ZoomControl",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/ZoomControl"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "StatusFilterBar",
+      "component": "StatusFilterBar",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/StatusFilterBar"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Footer",
+      "component": "Footer",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/organisms/Footer"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Header",
+      "component": "Header",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/organisms/Header"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Table",
+      "component": "Table",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "shared alias: DataGrid",
+      "referenceModule": "./components/organisms/Table"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "LeftNav",
+      "component": "LeftNav",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "shared alias: SideNav",
+      "referenceModule": "./components/organisms/LeftNav"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "SelectWithCRUD",
+      "component": "SelectWithCRUD",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/organisms/SelectWithCRUD"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "SelectWithDataGrid",
+      "component": "SelectWithDataGrid",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/organisms/SelectWithDataGrid"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "MRTGrid",
+      "component": "MRTGrid",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "shared alias: DataGrid",
+      "referenceModule": "./components/organisms/DataGrid/MRT/MRT_DataGrid"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "FullscreenWidgetView",
+      "component": "FullscreenWidgetView",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/organisms/FullscreenWidgetView"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "ZoomSelect",
+      "component": "ZoomSelect",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/organisms/ZoomSelect"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "FeatureIntro",
+      "component": "FeatureIntro",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/organisms/FeatureIntro"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "DateRangePicker",
+      "component": "DateRangePicker",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/scheduling.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/DateRangePicker"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Attachments",
+      "component": "Attachments",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-workflows.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/templates/Attachments"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Flyout",
+      "component": "Flyout",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-workflows.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/templates/Flyout"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "FlyoutErrorBoundary",
+      "component": "FlyoutErrorBoundary",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-workflows.tsx",
+      "implementation": "shared alias: ErrorBoundary",
+      "referenceModule": "./components/templates/Flyout/FlyoutErrorBoundary"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "Login",
+      "component": "Login",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-workflows.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/templates/Login"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "ElectonicSignature",
+      "component": "ElectonicSignature",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-workflows.tsx",
+      "implementation": "shared alias: ElectronicSignature",
+      "referenceModule": "./components/templates/ElectronicSignature"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "EvidenceUpload",
+      "component": "EvidenceUpload",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-workflows.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/templates/EvidenceUpload"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "EvidenceAndAttachments",
+      "component": "EvidenceAndAttachments",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-workflows.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/templates/EvidenceUpload/EvidenceAndAttachments"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "DocumentRenderer",
+      "component": "DocumentRenderer",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-workflows.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/templates/DocumentRenderer"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "CustomStyleWrapper",
+      "component": "CustomStyleWrapper",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: Box",
+      "referenceModule": "./components/atoms/CustomStyleWrapper"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "WrapperLabel",
+      "component": "WrapperLabel",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: FormControl",
+      "referenceModule": "./components/atoms/Common/WrapperLabel"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "UploadFileList",
+      "component": "UploadFileList",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-workflows.tsx",
+      "implementation": "shared alias: AttachmentList",
+      "referenceModule": "./components/molecules/FileUploader/utils/SharedComponents"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "DataGridWidget",
+      "component": "DataGridWidget",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "shared alias: DataGrid",
+      "referenceModule": "./components/templates/utils/shared/DataGridWidget"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "SmartCapture",
+      "component": "SmartCapture",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-workflows.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/templates/utils/shared/SmartCapture"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "EmptyState",
+      "component": "EmptyState",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/molecules/EmptyState/EmptyState"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "EmptyRecord",
+      "component": "EmptyRecord",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-workflows.tsx",
+      "implementation": "shared alias: EmptyState",
+      "referenceModule": "./components/molecules/EmptyState/EmptyState"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "AttachmentPreviewModal",
+      "component": "AttachmentPreviewModal",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-workflows.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/templates/Attachments/AttachmentPreviewModal"
+    },
+    {
+      "scope": "Web Pulse",
+      "reference": "CustomRowExpandByCell",
+      "component": "CustomRowExpandByCell",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-data.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/organisms/Table/CustomRowExpandByCell"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "PulseNativeThemeProvider",
+      "component": "PulseNativeThemeProvider",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: ThemeProvider",
+      "referenceModule": "./theme"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "Button",
+      "component": "Button",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/actions.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "Chip",
+      "component": "Chip",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "Avatar",
+      "component": "Avatar",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "Badge",
+      "component": "Badge",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "IconButton",
+      "component": "IconButton",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/actions.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "Switch",
+      "component": "Switch",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/inputs.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "Checkbox",
+      "component": "Checkbox",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/inputs.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "Textbox",
+      "component": "Textbox",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: TextField",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "Link",
+      "component": "Link",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/foundations.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "Typography",
+      "component": "Typography",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: Text",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "Notification",
+      "component": "Notification",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "Accordion",
+      "component": "Accordion",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "Label",
+      "component": "Label",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/foundations.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "TextArea",
+      "component": "TextArea",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/inputs.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "Progressbar",
+      "component": "Progressbar",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/reference-controls.tsx",
+      "implementation": "shared alias: LinearProgress",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Native kit",
+      "reference": "ListItem",
+      "component": "ListItem",
+      "package": "@orrb/pulse",
+      "present": true,
+      "file": "packages/pulse/src/components/display.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components"
+    },
+    {
+      "scope": "Charts",
+      "reference": "LineChart",
+      "component": "LineChart",
+      "package": "@orrb/pulse-charts",
+      "present": true,
+      "file": "packages/charts/src/charts.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/LineChart/LineChart"
+    },
+    {
+      "scope": "Charts",
+      "reference": "AreaChart",
+      "component": "AreaChart",
+      "package": "@orrb/pulse-charts",
+      "present": true,
+      "file": "packages/charts/src/charts.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/AreaChart/AreaChart"
+    },
+    {
+      "scope": "Charts",
+      "reference": "PieChart",
+      "component": "PieChart",
+      "package": "@orrb/pulse-charts",
+      "present": true,
+      "file": "packages/charts/src/reference-charts.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/PieChart/PieChart"
+    },
+    {
+      "scope": "Charts",
+      "reference": "Card",
+      "component": "ChartCard",
+      "package": "@orrb/pulse-charts",
+      "present": true,
+      "file": "packages/charts/src/reference-charts.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/Card/Card"
+    },
+    {
+      "scope": "Charts",
+      "reference": "BarChart",
+      "component": "BarChart",
+      "package": "@orrb/pulse-charts",
+      "present": true,
+      "file": "packages/charts/src/charts.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/BarChart/BarChart"
+    },
+    {
+      "scope": "Charts",
+      "reference": "StatusCard",
+      "component": "ChartStatusCard",
+      "package": "@orrb/pulse-charts",
+      "present": true,
+      "file": "packages/charts/src/reference-charts.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/StatusCard/StatusCard"
+    },
+    {
+      "scope": "Charts",
+      "reference": "GaugeChart",
+      "component": "GaugeChart",
+      "package": "@orrb/pulse-charts",
+      "present": true,
+      "file": "packages/charts/src/reference-charts.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/GaugeChart/GaugeChart"
+    },
+    {
+      "scope": "Charts",
+      "reference": "RadarChart",
+      "component": "RadarChart",
+      "package": "@orrb/pulse-charts",
+      "present": true,
+      "file": "packages/charts/src/reference-charts.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/RadarChart/RadarChart"
+    },
+    {
+      "scope": "Charts",
+      "reference": "ScatterChart",
+      "component": "ScatterChart",
+      "package": "@orrb/pulse-charts",
+      "present": true,
+      "file": "packages/charts/src/reference-charts.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/ScatterChart/ScatterChart"
+    },
+    {
+      "scope": "Charts",
+      "reference": "HeatMap",
+      "component": "HeatMap",
+      "package": "@orrb/pulse-charts",
+      "present": true,
+      "file": "packages/charts/src/reference-charts.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/HeatMap/HeatMap"
+    },
+    {
+      "scope": "Charts",
+      "reference": "BoxPlot",
+      "component": "BoxPlot",
+      "package": "@orrb/pulse-charts",
+      "present": true,
+      "file": "packages/charts/src/reference-charts.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/BoxPlot/BoxPlot"
+    },
+    {
+      "scope": "Charts",
+      "reference": "Histogram",
+      "component": "Histogram",
+      "package": "@orrb/pulse-charts",
+      "present": true,
+      "file": "packages/charts/src/reference-charts.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/Histogram/Histogram"
+    },
+    {
+      "scope": "Charts",
+      "reference": "ScorePlot",
+      "component": "ScorePlot",
+      "package": "@orrb/pulse-charts",
+      "present": true,
+      "file": "packages/charts/src/reference-charts.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/ScorePlot/ScorePlot"
+    },
+    {
+      "scope": "Charts",
+      "reference": "GanttChart",
+      "component": "GanttChart",
+      "package": "@orrb/pulse-charts",
+      "present": true,
+      "file": "packages/charts/src/reference-charts.tsx",
+      "implementation": "implementation",
+      "referenceModule": "./components/GanttChart/GanttChart"
+    }
+  ],
+  "internalDirectories": [
+    {
+      "scope": "native-kit",
+      "layer": "atoms",
+      "reference": "Avatar",
+      "component": "Avatar",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "atoms",
+      "reference": "Badge",
+      "component": "Badge",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "atoms",
+      "reference": "Button",
+      "component": "Button",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "atoms",
+      "reference": "Checkbox",
+      "component": "Checkbox",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "atoms",
+      "reference": "Chip",
+      "component": "Chip",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "atoms",
+      "reference": "IconButton",
+      "component": "IconButton",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "atoms",
+      "reference": "Label",
+      "component": "Label",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "atoms",
+      "reference": "Link",
+      "component": "Link",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "atoms",
+      "reference": "ListItem",
+      "component": "ListItem",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "atoms",
+      "reference": "Progressbar",
+      "component": "Progressbar",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "atoms",
+      "reference": "Switch",
+      "component": "Switch",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "atoms",
+      "reference": "TextArea",
+      "component": "TextArea",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "atoms",
+      "reference": "Textbox",
+      "component": "Textbox",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "atoms",
+      "reference": "Typography",
+      "component": "Typography",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "molecules",
+      "reference": "Accordion",
+      "component": "Accordion",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "molecules",
+      "reference": "EvidenceUploadBar",
+      "component": "EvidenceUploadBar",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "molecules",
+      "reference": "Flyout",
+      "component": "Flyout",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "molecules",
+      "reference": "Modal",
+      "component": "Modal",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "molecules",
+      "reference": "Notification",
+      "component": "Notification",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "molecules",
+      "reference": "Popper",
+      "component": "Popper",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "molecules",
+      "reference": "Search",
+      "component": "Search",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "molecules",
+      "reference": "SwitchWithLabel",
+      "component": "SwitchWithLabel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "molecules",
+      "reference": "Tabs",
+      "component": "Tabs",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "organisms",
+      "reference": "Header",
+      "component": "Header",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "organisms",
+      "reference": "TaskList",
+      "component": "TaskList",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "native-kit",
+      "layer": "templates",
+      "reference": "ElectronicSignature",
+      "component": "ElectronicSignature",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "AdaptiveMenu",
+      "component": "AdaptiveMenu",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "AdornmentButton",
+      "component": "AdornmentButton",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Arrow",
+      "component": "Arrow",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Avatar",
+      "component": "Avatar",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Backdrop",
+      "component": "Backdrop",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Badge",
+      "component": "Badge",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Box",
+      "component": "Box",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Button",
+      "component": "Button",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Checkbox",
+      "component": "Checkbox",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Chip",
+      "component": "Chip",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Common",
+      "component": null,
+      "status": "Internal grouping or demo; not a public reusable component"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "CssBaseline",
+      "component": "CssBaseline",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "CustomStyleWrapper",
+      "component": "CustomStyleWrapper",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Divider",
+      "component": "Divider",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "ExpandCollapse",
+      "component": "ExpandCollapse",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "FormControl",
+      "component": "FormControl",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "FormControlLabel",
+      "component": "FormControlLabel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "FormLabel",
+      "component": "FormLabel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "GradientButton",
+      "component": "GradientButton",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Grid",
+      "component": "Grid",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "HelperText",
+      "component": "HelperText",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "IconButton",
+      "component": "IconButton",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "InlineEdit",
+      "component": "InlineEdit",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Link",
+      "component": "Link",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "List",
+      "component": "List",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "ListItem",
+      "component": "ListItem",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Loader",
+      "component": "Loader",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Marker",
+      "component": "Marker",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Menu",
+      "component": "Menu",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "MenuItem",
+      "component": "MenuItem",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Progressbar",
+      "component": "Progressbar",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Radio",
+      "component": "Radio",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Region",
+      "component": "Region",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Skeleton",
+      "component": "Skeleton",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Slider",
+      "component": "Slider",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Stack",
+      "component": "Stack",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "SuggestionItem",
+      "component": "SuggestionItem",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Switch",
+      "component": "Switch",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Tab",
+      "component": "Tab",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "TextArea",
+      "component": "TextArea",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "TextField",
+      "component": "TextField",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "ThemeProvider",
+      "component": "ThemeProvider",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "ToggleButton",
+      "component": "ToggleButton",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "atoms",
+      "reference": "Typography",
+      "component": "Typography",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "micro-templates",
+      "reference": "BreadcrumbLegendsPanel",
+      "component": "BreadcrumbLegendsPanel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "micro-templates",
+      "reference": "CollapsibleToggleSidePanel",
+      "component": "CollapsibleToggleSidePanel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "micro-templates",
+      "reference": "FooterActionsPanel",
+      "component": "FooterActionsPanel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "micro-templates",
+      "reference": "HeaderActionsPanel",
+      "component": "HeaderActionsPanel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "micro-templates",
+      "reference": "PageBodyContentPanel",
+      "component": "PageBodyContentPanel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "micro-templates",
+      "reference": "StatusFilterTogglePanel",
+      "component": "StatusFilterTogglePanel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "micro-templates",
+      "reference": "StepperHeaderPanel",
+      "component": "StepperHeaderPanel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "micro-templates",
+      "reference": "TabsStatusFilterPanel",
+      "component": "TabsStatusFilterPanel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Accordion",
+      "component": "Accordion",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "AccordionGroup",
+      "component": "AccordionGroup",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "AutoComplete",
+      "component": "AutoComplete",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "AutoCompleteWithActionButton",
+      "component": "AutoCompleteWithActionButton",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "AvatarGroup",
+      "component": "AvatarGroup",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "AvatarSplitGroup",
+      "component": "AvatarSplitGroup",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Breadcrumbs",
+      "component": "Breadcrumbs",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "ButtonGroup",
+      "component": "ButtonGroup",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Calendar",
+      "component": "Calendar",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "CanvasActions",
+      "component": "CanvasActions",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Carousel",
+      "component": "Carousel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "CarouselPagination",
+      "component": "CarouselPagination",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "CheckboxCard",
+      "component": "CheckboxCard",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "CheckboxGroup",
+      "component": "CheckboxGroup",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "CodeSnippet",
+      "component": "CodeSnippet",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "ColorSelector",
+      "component": "ColorSelector",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "DataGridToolbar",
+      "component": "DataGridToolbar",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "DatePicker",
+      "component": "DatePicker",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "DateRangePicker",
+      "component": "DateRangePicker",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "DateTimePicker",
+      "component": "DateTimePicker",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "DraggableListItem",
+      "component": "DraggableListItem",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "EmptyState",
+      "component": "EmptyState",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "ErrorBoundary",
+      "component": "ErrorBoundary",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "EventCard",
+      "component": "EventCard",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Fieldset",
+      "component": "Fieldset",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "FileUploader",
+      "component": "FileUploader",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "HighLighter",
+      "component": "HighLighter",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "KPICard",
+      "component": "KPICard",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Modal",
+      "component": "Modal",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "NavigationBar",
+      "component": "NavigationBar",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "NavigationRail",
+      "component": "NavigationRail",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Notification",
+      "component": "Notification",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Pagination",
+      "component": "Pagination",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "PhoneNumber",
+      "component": "PhoneNumber",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Popover",
+      "component": "Popover",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "ProgressbarWithLabel",
+      "component": "ProgressbarWithLabel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "RadioCard",
+      "component": "RadioCard",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "RadioGroup",
+      "component": "RadioGroup",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "RichTextEditor",
+      "component": "RichTextEditor",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "RichTextViewer",
+      "component": "RichTextViewer",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Search",
+      "component": "Search",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Select",
+      "component": "Select",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "SelectWithActionButton",
+      "component": "SelectWithActionButton",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "SelectionCard",
+      "component": "SelectionCard",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "SideNav",
+      "component": "SideNav",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "SidePanel",
+      "component": "SidePanel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "SliderWithLabel",
+      "component": "SliderWithLabel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Status",
+      "component": "Status",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "StatusChip",
+      "component": "StatusChip",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "StatusFilterBar",
+      "component": "StatusFilterBar",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Stepper",
+      "component": "Stepper",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "SuggestionGroup",
+      "component": "SuggestionGroup",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "SwitchWithLabel",
+      "component": "SwitchWithLabel",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Tabs",
+      "component": "Tabs",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "TallyCounter",
+      "component": "TallyCounter",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "TimePicker",
+      "component": "TimePicker",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "ToggleButtonGroup",
+      "component": "ToggleButtonGroup",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "Tooltip",
+      "component": "Tooltip",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "TransferList",
+      "component": "TransferList",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "TreeView",
+      "component": "TreeView",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "VersionCard",
+      "component": "VersionCard",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "WorkspaceCard",
+      "component": "WorkspaceCard",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "ZoomControl",
+      "component": "ZoomControl",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "molecules",
+      "reference": "common",
+      "component": null,
+      "status": "Internal grouping or demo; not a public reusable component"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "organisms",
+      "reference": "DataGrid",
+      "component": "DataGrid",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "organisms",
+      "reference": "FeatureIntro",
+      "component": "FeatureIntro",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "organisms",
+      "reference": "Footer",
+      "component": "Footer",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "organisms",
+      "reference": "FullscreenWidgetView",
+      "component": "FullscreenWidgetView",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "organisms",
+      "reference": "Header",
+      "component": "Header",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "organisms",
+      "reference": "LeftNav",
+      "component": "LeftNav",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "organisms",
+      "reference": "Section",
+      "component": "Section",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "organisms",
+      "reference": "SelectWithCRUD",
+      "component": "SelectWithCRUD",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "organisms",
+      "reference": "SelectWithDataGrid",
+      "component": "SelectWithDataGrid",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "organisms",
+      "reference": "Table",
+      "component": "Table",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "organisms",
+      "reference": "ZoomSelect",
+      "component": "ZoomSelect",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "AIFormBuilder",
+      "component": "AIFormBuilder",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Attachments",
+      "component": "Attachments",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "AuditTrailComparison",
+      "component": "AuditTrailComparison",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "CRUD",
+      "component": "CRUD",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Canvas",
+      "component": "Canvas",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Configuration",
+      "component": "Configuration",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Create",
+      "component": "Create",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Dashboard",
+      "component": "Dashboard",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "DataGrid",
+      "component": "DataGrid",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "DataGridComparison",
+      "component": "DataGridComparison",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "DatahubDahboard",
+      "component": "DatahubDashboard",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "DocumentRenderer",
+      "component": "DocumentRenderer",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Edit",
+      "component": "Edit",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "ElectronicDataCapture",
+      "component": "ElectronicDataCapture",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "ElectronicSignature",
+      "component": "ElectronicSignature",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "EntityDashboard",
+      "component": "EntityDashboard",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "EvidenceFlyout",
+      "component": "EvidenceFlyout",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "EvidenceUpload",
+      "component": "EvidenceUpload",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Flyout",
+      "component": "Flyout",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "FormPage",
+      "component": "FormPage",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "FreeflowDashboard",
+      "component": "FreeflowDashboard",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Icons",
+      "component": "IconCatalogue",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Inventory",
+      "component": "Inventory",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "ListingPage",
+      "component": "ListingPage",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Login",
+      "component": "Login",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "MetaData",
+      "component": "MetaData",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Misc",
+      "component": null,
+      "status": "Internal grouping or demo; not a public reusable component"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "PageNotFound",
+      "component": "PageNotFound",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Profile",
+      "component": "Profile",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "RolesAndUser",
+      "component": "RolesAndUser",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Sandbox",
+      "component": null,
+      "status": "Internal grouping or demo; not a public reusable component"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Taxonomy",
+      "component": "Taxonomy",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "TransferTasks",
+      "component": "TransferTasks",
+      "status": "Mapped to ORRB pattern"
+    },
+    {
+      "scope": "pulse (web)",
+      "layer": "templates",
+      "reference": "Workflow",
+      "component": "Workflow",
+      "status": "Mapped to ORRB pattern"
+    }
+  ]
+}

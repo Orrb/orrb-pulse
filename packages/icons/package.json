@@ -1,0 +1,35 @@
+{
+  "version": "0.4.0",
+  "private": false,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "react-native": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "react-native": "./src/index.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "dist",
+    "THIRD-PARTY-HUGEICONS-LICENSE.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b"
+  },
+  "name": "@orrb/pulse-icons",
+  "dependencies": {
+    "@orrb/pulse-designkit": "0.4.0"
+  },
+  "peerDependencies": {
+    "react": "^19.1.0",
+    "react-native": "^0.81.0",
+    "react-native-svg": "15.12.1"
+  }
+}

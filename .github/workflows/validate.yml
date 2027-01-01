@@ -1,0 +1,30 @@
+name: Validate ORRB Pulse
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+env:
+  EXPO_NO_TELEMETRY: "1"
+  CI: "true"
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci --no-audit
+      - run: npm run stories:generate
+      - run: npm run validate
+      - run: npm run format:check
+      - run: npm run storybook:build
+      - run: npx playwright install chromium
+      - run: npm run test:e2e
+      - run: npm run sbom > sbom.cdx.json
+      - run: npm run storybook:build:android
+      - run: npm run storybook:build:ios
+      - run: npm audit --audit-level=low

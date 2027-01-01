@@ -1,0 +1,9 @@
+**/dist/
+**/node_modules/
+**/.expo/
+**/coverage/
+package-lock.json
+**/storybook.requires.ts
+**/storybook-dist/
+**/storybook-web-dist/
+**/storybook-public/

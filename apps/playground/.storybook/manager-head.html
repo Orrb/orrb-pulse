@@ -1,0 +1,12 @@
+<style>
+  /* Preserve logical device size when the workbench is smaller than the device.
+     Scroll the canvas rather than shrinking the iframe's layout viewport. */
+  #storybook-preview-wrapper div:has(> div > #storybook-preview-iframe) {
+    flex-shrink: 0 !important;
+  }
+  #storybook-preview-wrapper div:has(> div > div > #storybook-preview-iframe) {
+    justify-content: safe center;
+    align-items: safe center;
+    overflow: auto;
+  }
+</style>

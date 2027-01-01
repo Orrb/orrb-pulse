@@ -1,0 +1,5322 @@
+[
+  {
+    "queue": 1,
+    "name": "PulseThemeProvider",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/theme.tsx",
+    "review": "Prior dedicated cycle; declaration updated",
+    "documentedProps": 11,
+    "stories": 20,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 2,
+    "name": "Box",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 45,
+    "stories": 15,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 3,
+    "name": "Stack",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 46,
+    "stories": 13,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 4,
+    "name": "HStack",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 47,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 5,
+    "name": "Surface",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 50,
+    "stories": 25,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 6,
+    "name": "Text",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 28,
+    "stories": 27,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 7,
+    "name": "NumericText",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 35,
+    "stories": 22,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 8,
+    "name": "CurrencyText",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 36,
+    "stories": 23,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 9,
+    "name": "Heading",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 29,
+    "stories": 23,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 10,
+    "name": "Caption",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 28,
+    "stories": 17,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 11,
+    "name": "Label",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 28,
+    "stories": 17,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 12,
+    "name": "Icon",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/icons.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 8,
+    "stories": 39,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 13,
+    "name": "MotionPressable",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/motion.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 16,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 14,
+    "name": "MotionCollapse",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/motion.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 5,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 15,
+    "name": "MotionEntrance",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/motion.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 5,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 16,
+    "name": "Button",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 26,
+    "stories": 30,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 17,
+    "name": "IconButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 26,
+    "stories": 26,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 18,
+    "name": "Divider",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 17,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 19,
+    "name": "Badge",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 14,
+    "stories": 19,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 20,
+    "name": "Avatar",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 20,
+    "stories": 23,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 21,
+    "name": "RatingDisplay",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 7,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 22,
+    "name": "Checkbox",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 13,
+    "stories": 13,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 23,
+    "name": "Switch",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 12,
+    "stories": 12,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 24,
+    "name": "SegmentedControl",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 8,
+    "stories": 8,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 25,
+    "name": "BottomSheet",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 15,
+    "stories": 10,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 26,
+    "name": "CopyButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 10,
+    "stories": 19,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 27,
+    "name": "Skeleton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 8,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 28,
+    "name": "HoldToConfirmButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 11,
+    "stories": 9,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 29,
+    "name": "RatingInput",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 10,
+    "stories": 11,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 30,
+    "name": "SearchInput",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 39,
+    "stories": 15,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 31,
+    "name": "ContextMenu",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 9,
+    "stories": 10,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 32,
+    "name": "RouteSummary",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 14,
+    "stories": 7,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 33,
+    "name": "SeatAvailabilityIndicator",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 6,
+    "stories": 8,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 34,
+    "name": "IdentityVerificationStatus",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 5,
+    "stories": 10,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 35,
+    "name": "OrganizationVerificationBadge",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 5,
+    "stories": 11,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 36,
+    "name": "RideTimeFareHeader",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/ride-presentation.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 9,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 37,
+    "name": "RideDriverVehicleSummary",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/ride-presentation.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 5,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 38,
+    "name": "CoRiderPrivacyPanel",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/ride-presentation.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 5,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 39,
+    "name": "DriverReliabilityStats",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/ride-presentation.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 4,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 40,
+    "name": "VerifiedIdentityLedger",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/ride-presentation.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 4,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 41,
+    "name": "MaskedRegistrationCopy",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/ride-presentation.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 3,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 42,
+    "name": "PassengerSeatSelector",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 6,
+    "stories": 7,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 43,
+    "name": "KeyValueList",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 4,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 44,
+    "name": "FareBreakdown",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 6,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 45,
+    "name": "RidePolicyLinks",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/ride-presentation.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 3,
+    "stories": 2,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 46,
+    "name": "RideOfferCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 18,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 47,
+    "name": "RideMatchCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 18,
+    "stories": 11,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 48,
+    "name": "NearbyRideCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 19,
+    "stories": 11,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 49,
+    "name": "RecommendedRideCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 19,
+    "stories": 11,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 50,
+    "name": "UpcomingRideCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 18,
+    "stories": 11,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 51,
+    "name": "RideSummaryCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 4,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 52,
+    "name": "RideDetailsScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 10,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 53,
+    "name": "ActiveRideScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Prior dedicated cycle",
+    "documentedProps": 9,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 54,
+    "name": "Overlay",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 12,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 55,
+    "name": "AbsoluteContainer",
+    "implementation": "shared alias: Overlay",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Shared alias",
+    "documentedProps": 12,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 56,
+    "name": "AspectRatioContainer",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 13,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 57,
+    "name": "Backdrop",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 58,
+    "name": "Card",
+    "implementation": "shared alias: Surface",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Shared alias",
+    "documentedProps": 50,
+    "stories": 12,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 59,
+    "name": "VStack",
+    "implementation": "shared alias: Stack",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Shared alias",
+    "documentedProps": 46,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 60,
+    "name": "Column",
+    "implementation": "shared alias: VStack",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Shared alias",
+    "documentedProps": 46,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 61,
+    "name": "Container",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 17,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 62,
+    "name": "ErrorText",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 28,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 63,
+    "name": "ExpandableText",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 28,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 64,
+    "name": "Flex",
+    "implementation": "shared alias: Box",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Shared alias",
+    "documentedProps": 45,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 65,
+    "name": "GlassSurface",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 50,
+    "stories": 12,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 66,
+    "name": "Grid",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 4,
+    "stories": 2,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 67,
+    "name": "HelperText",
+    "implementation": "shared alias: Caption",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Shared alias",
+    "documentedProps": 28,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 68,
+    "name": "HighlightedText",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 28,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 69,
+    "name": "KeyboardAwareContainer",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 12,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 70,
+    "name": "Link",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 28,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 71,
+    "name": "Paragraph",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 28,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 72,
+    "name": "ResponsiveContainer",
+    "implementation": "shared alias: Container",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Shared alias",
+    "documentedProps": 17,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 73,
+    "name": "Row",
+    "implementation": "shared alias: HStack",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Shared alias",
+    "documentedProps": 47,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 74,
+    "name": "SafeAreaContainer",
+    "implementation": "shared alias: SafeAreaView",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Shared alias",
+    "documentedProps": 12,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 75,
+    "name": "Screen",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 12,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 76,
+    "name": "ScreenContainer",
+    "implementation": "shared alias: Screen",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Shared alias",
+    "documentedProps": 12,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 77,
+    "name": "ScrollContainer",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 12,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 78,
+    "name": "Spacer",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 1,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 79,
+    "name": "TruncatedText",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 28,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 80,
+    "name": "View",
+    "implementation": "shared alias: Box",
+    "source": "packages/pulse/src/components/foundations.tsx",
+    "review": "Shared alias",
+    "documentedProps": 45,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 81,
+    "name": "IconCatalogue",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-icons.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 82,
+    "name": "ReferenceIcon",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-icons.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 5,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 83,
+    "name": "ActionButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 26,
+    "stories": 25,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 84,
+    "name": "BackButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 85,
+    "name": "ButtonGroup",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 86,
+    "name": "CloseButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 87,
+    "name": "ExtendedFloatingActionButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 26,
+    "stories": 25,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 88,
+    "name": "FloatingActionButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 26,
+    "stories": 26,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 89,
+    "name": "GradientButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 26,
+    "stories": 25,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 90,
+    "name": "LoadingButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 26,
+    "stories": 25,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 91,
+    "name": "ShareButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 92,
+    "name": "ToggleButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 27,
+    "stories": 27,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 93,
+    "name": "ToggleButtonGroup",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/actions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 94,
+    "name": "AutoComplete",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 95,
+    "name": "CharacterCounter",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 96,
+    "name": "CheckboxCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 7,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 97,
+    "name": "CheckboxGroup",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 98,
+    "name": "Counter",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 7,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 99,
+    "name": "CurrencyInput",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 32,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 100,
+    "name": "FormSection",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 101,
+    "name": "Fieldset",
+    "implementation": "shared alias: FormSection",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Shared alias",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 102,
+    "name": "FormField",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 2,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 103,
+    "name": "FormGroup",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 104,
+    "name": "InputAdornment",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 105,
+    "name": "MaskedInput",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 32,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 106,
+    "name": "NumericInput",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 31,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 107,
+    "name": "OTPInput",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 108,
+    "name": "PasswordInput",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 31,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 109,
+    "name": "PhoneNumberInput",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 31,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 110,
+    "name": "PINInput",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 111,
+    "name": "RadioButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 7,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 112,
+    "name": "RadioCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 7,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 113,
+    "name": "RadioGroup",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 114,
+    "name": "RangeSlider",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 115,
+    "name": "Slider",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 116,
+    "name": "StepperInput",
+    "implementation": "shared alias: Counter",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Shared alias",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 117,
+    "name": "SwitchWithLabel",
+    "implementation": "shared alias: Switch",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Shared alias",
+    "documentedProps": 12,
+    "stories": 10,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 118,
+    "name": "TextArea",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 31,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 119,
+    "name": "TextInput",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 31,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 120,
+    "name": "ValidationMessage",
+    "implementation": "shared alias: ErrorText",
+    "source": "packages/pulse/src/components/inputs.tsx",
+    "review": "Shared alias",
+    "documentedProps": 28,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 121,
+    "name": "ActionSheet",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 122,
+    "name": "AlertDialog",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 9,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 123,
+    "name": "ConfirmationDialog",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 12,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 124,
+    "name": "Select",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 125,
+    "name": "Dropdown",
+    "implementation": "shared alias: Select",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Shared alias",
+    "documentedProps": 6,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 126,
+    "name": "DropdownMenu",
+    "implementation": "shared alias: ContextMenu",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Shared alias",
+    "documentedProps": 9,
+    "stories": 7,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 127,
+    "name": "FilterSheet",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 9,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 128,
+    "name": "FloatingMenu",
+    "implementation": "shared alias: ContextMenu",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Shared alias",
+    "documentedProps": 9,
+    "stories": 7,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 129,
+    "name": "FullScreenBottomSheet",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 130,
+    "name": "FullScreenDialog",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 131,
+    "name": "Modal",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 132,
+    "name": "MultiSelect",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 133,
+    "name": "SelectionSheet",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 9,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 134,
+    "name": "SplitButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 135,
+    "name": "Tooltip",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/overlays.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 136,
+    "name": "AppBar",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/navigation.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 137,
+    "name": "BottomNavigation",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/navigation.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 5,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 138,
+    "name": "FloatingTabBar",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/navigation.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 139,
+    "name": "LargeTitleHeader",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/navigation.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 140,
+    "name": "NavigationHeader",
+    "implementation": "shared alias: AppBar",
+    "source": "packages/pulse/src/components/navigation.tsx",
+    "review": "Shared alias",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 141,
+    "name": "NavigationRail",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/navigation.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 142,
+    "name": "ProgressStepper",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/navigation.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 143,
+    "name": "ScrollableTabs",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/navigation.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 144,
+    "name": "Stepper",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/navigation.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 145,
+    "name": "StickyFooter",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/navigation.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 146,
+    "name": "StickyHeader",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/navigation.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 147,
+    "name": "Tabs",
+    "implementation": "shared alias: SegmentedControl",
+    "source": "packages/pulse/src/components/navigation.tsx",
+    "review": "Shared alias",
+    "documentedProps": 8,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 148,
+    "name": "TabView",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/navigation.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 149,
+    "name": "GestureSurface",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/interactions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 150,
+    "name": "LongPressAction",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/interactions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 151,
+    "name": "NavigationDrawer",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/interactions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 152,
+    "name": "PressableSurface",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/interactions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 153,
+    "name": "ReorderableList",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/interactions.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 154,
+    "name": "ScreenTransition",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/interactions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 155,
+    "name": "SwipeableRow",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/interactions.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 156,
+    "name": "SwipeableCard",
+    "implementation": "shared alias: SwipeableRow",
+    "source": "packages/pulse/src/components/interactions.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 157,
+    "name": "SwipeableListItem",
+    "implementation": "shared alias: SwipeableRow",
+    "source": "packages/pulse/src/components/interactions.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 158,
+    "name": "SwipeAction",
+    "implementation": "shared alias: SwipeableRow",
+    "source": "packages/pulse/src/components/interactions.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 159,
+    "name": "SwipeToConfirm",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/interactions.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 160,
+    "name": "Accordion",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 161,
+    "name": "AccordionGroup",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 162,
+    "name": "Timeline",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 163,
+    "name": "ActivityFeed",
+    "implementation": "shared alias: Timeline",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Shared alias",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 164,
+    "name": "Loader",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 165,
+    "name": "ActivityIndicator",
+    "implementation": "shared alias: Loader",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Shared alias",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 166,
+    "name": "AvatarGroup",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 167,
+    "name": "Banner",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 168,
+    "name": "Carousel",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 169,
+    "name": "CarouselPagination",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 2,
+    "stories": 2,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 170,
+    "name": "Chip",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 171,
+    "name": "CollapsibleContainer",
+    "implementation": "shared alias: Accordion",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 172,
+    "name": "DescriptionList",
+    "implementation": "shared alias: KeyValueList",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Shared alias",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 173,
+    "name": "EmptyState",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 174,
+    "name": "ErrorBoundary",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 0,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 175,
+    "name": "ErrorState",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 176,
+    "name": "ExpandableContainer",
+    "implementation": "shared alias: Accordion",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 177,
+    "name": "ExpandableList",
+    "implementation": "shared alias: AccordionGroup",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Shared alias",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 178,
+    "name": "FilterChip",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 179,
+    "name": "ImageGallery",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 180,
+    "name": "ImageViewer",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 181,
+    "name": "InfiniteScroll",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 14,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 182,
+    "name": "InformationCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 52,
+    "stories": 12,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 183,
+    "name": "InlineAlert",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 184,
+    "name": "KPICard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 185,
+    "name": "LinearProgress",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 186,
+    "name": "List",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 12,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 187,
+    "name": "ListItem",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 188,
+    "name": "MaintenanceState",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 189,
+    "name": "MediaPreview",
+    "implementation": "shared alias: ImageViewer",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Shared alias",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 190,
+    "name": "MobileDataCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 191,
+    "name": "MobileDataTable",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 192,
+    "name": "NetworkStatus",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 193,
+    "name": "Notification",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 194,
+    "name": "OfflineState",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 195,
+    "name": "PermissionState",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 196,
+    "name": "PhotoGallery",
+    "implementation": "shared alias: ImageGallery",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Shared alias",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 197,
+    "name": "ProgressCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 198,
+    "name": "PullToRefresh",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 199,
+    "name": "RetryState",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 200,
+    "name": "SectionList",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 12,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 201,
+    "name": "SelectionCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 202,
+    "name": "Snackbar",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 203,
+    "name": "StatisticCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 204,
+    "name": "StatusBadge",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 15,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 205,
+    "name": "StatusCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 206,
+    "name": "StatusChip",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 14,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 207,
+    "name": "StatusIndicator",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 208,
+    "name": "SuccessState",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 209,
+    "name": "SummaryCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 54,
+    "stories": 12,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 210,
+    "name": "SwipeableCarousel",
+    "implementation": "shared alias: Carousel",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 211,
+    "name": "Toast",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 212,
+    "name": "UpdateAvailableState",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 213,
+    "name": "VirtualizedList",
+    "implementation": "shared alias: List",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Shared alias",
+    "documentedProps": 12,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 214,
+    "name": "WarningState",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/display.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 215,
+    "name": "AddressCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 216,
+    "name": "AttachmentCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 217,
+    "name": "AttachmentList",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 218,
+    "name": "CameraPicker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 219,
+    "name": "CurrentLocationButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 220,
+    "name": "DistanceIndicator",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 221,
+    "name": "DocumentPicker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 222,
+    "name": "EstimatedArrivalIndicator",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 223,
+    "name": "FileTypeIcon",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 224,
+    "name": "FileUploader",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 225,
+    "name": "FullScreenImageViewer",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 226,
+    "name": "ImagePicker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 227,
+    "name": "LocationPermissionState",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 228,
+    "name": "LocationPicker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 229,
+    "name": "LocationSearch",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 230,
+    "name": "MapBottomSheet",
+    "implementation": "shared alias: BottomSheet",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Shared alias",
+    "documentedProps": 15,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 231,
+    "name": "MapContainer",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 232,
+    "name": "ProfilePhotoPicker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 233,
+    "name": "SavedLocationCard",
+    "implementation": "shared alias: AddressCard",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Shared alias",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 234,
+    "name": "UploadProgress",
+    "implementation": "shared alias: LinearProgress",
+    "source": "packages/pulse/src/components/media-location.tsx",
+    "review": "Shared alias",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 235,
+    "name": "TimeSlotPicker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 236,
+    "name": "AvailabilitySelector",
+    "implementation": "shared alias: TimeSlotPicker",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 237,
+    "name": "Calendar",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 238,
+    "name": "CalendarStrip",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 239,
+    "name": "Countdown",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 240,
+    "name": "DatePicker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 7,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 241,
+    "name": "DateRangePicker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 242,
+    "name": "DateTimePicker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 243,
+    "name": "DurationPicker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 244,
+    "name": "MonthView",
+    "implementation": "shared alias: Calendar",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 245,
+    "name": "WeekdaySelector",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 246,
+    "name": "RecurrenceSelector",
+    "implementation": "shared alias: WeekdaySelector",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 247,
+    "name": "TimePicker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 248,
+    "name": "TimeRangePicker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 249,
+    "name": "WeekView",
+    "implementation": "shared alias: CalendarStrip",
+    "source": "packages/pulse/src/components/scheduling.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 250,
+    "name": "CollapsibleHeader",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 251,
+    "name": "CountryCodePicker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 252,
+    "name": "DocumentPreview",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 253,
+    "name": "DraggableBottomSheet",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 8,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 254,
+    "name": "DriverLocationMarker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 255,
+    "name": "DropOffMarker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 256,
+    "name": "FullScreenOverlay",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 257,
+    "name": "MapControls",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 258,
+    "name": "MapMarker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 259,
+    "name": "NavigationBadge",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 260,
+    "name": "PickupMarker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 261,
+    "name": "Popover",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 262,
+    "name": "Portal",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 263,
+    "name": "RichTextViewer",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 264,
+    "name": "RoutePolyline",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 265,
+    "name": "RoutePreview",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 266,
+    "name": "ScheduleCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 267,
+    "name": "ScheduleTimeline",
+    "implementation": "shared alias: Timeline",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Shared alias",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 268,
+    "name": "Shimmer",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 269,
+    "name": "StickyContainer",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 270,
+    "name": "WaypointMarker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 271,
+    "name": "ZoomableImage",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/additions.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 272,
+    "name": "DraggableItem",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/advanced-media.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 15,
+    "stories": 9,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 273,
+    "name": "ImageCropper",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/advanced-media.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 11,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 274,
+    "name": "PinchToZoom",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/advanced-media.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 12,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 275,
+    "name": "VideoPreview",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/advanced-media.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 10,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 276,
+    "name": "AdaptiveMenu",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 14,
+    "stories": 13,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 277,
+    "name": "Arrow",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 8,
+    "stories": 7,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 278,
+    "name": "AutoCompleteWithActionButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 9,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 279,
+    "name": "Breadcrumbs",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 280,
+    "name": "CanvasActions",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 281,
+    "name": "CodeSnippet",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 282,
+    "name": "ColorSelector",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 9,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 283,
+    "name": "CssBaseline",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 12,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 284,
+    "name": "CustomStyleWrapper",
+    "implementation": "shared alias: Box",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 45,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 285,
+    "name": "CustomTabPanel",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 286,
+    "name": "Popper",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 287,
+    "name": "Drawer",
+    "implementation": "shared alias: Popper",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 288,
+    "name": "ExpandCollapse",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 289,
+    "name": "FormControl",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 21,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 290,
+    "name": "FormControlLabel",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 291,
+    "name": "FormLabel",
+    "implementation": "shared alias: Label",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 28,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 292,
+    "name": "FullscreenWidgetView",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 293,
+    "name": "Highlighter",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 31,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 294,
+    "name": "InlineEdit",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 9,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 295,
+    "name": "LinearProgressWithLabel",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 3,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 296,
+    "name": "Marker",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 297,
+    "name": "Menu",
+    "implementation": "shared alias: AdaptiveMenu",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 14,
+    "stories": 13,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 298,
+    "name": "MenuItem",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 10,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 299,
+    "name": "ModalFloatingPanel",
+    "implementation": "shared alias: Popper",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 300,
+    "name": "PhoneNumber",
+    "implementation": "shared alias: PhoneNumberInput",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 31,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 301,
+    "name": "Progressbar",
+    "implementation": "shared alias: LinearProgress",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 302,
+    "name": "ThemeProvider",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 12,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 303,
+    "name": "PulseNativeThemeProvider",
+    "implementation": "shared alias: ThemeProvider",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 12,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 304,
+    "name": "Radio",
+    "implementation": "shared alias: RadioButton",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 6,
+    "stories": 7,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 305,
+    "name": "Region",
+    "implementation": "shared alias: Box",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 45,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 306,
+    "name": "Search",
+    "implementation": "shared alias: SearchInput",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 39,
+    "stories": 10,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 307,
+    "name": "SelectWithActionButton",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 10,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 308,
+    "name": "SliderWithLabel",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 309,
+    "name": "StyledButtonGroup",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 310,
+    "name": "Tab",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 311,
+    "name": "TallyCounter",
+    "implementation": "shared alias: Counter",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 312,
+    "name": "TextField",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 34,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 313,
+    "name": "Textbox",
+    "implementation": "shared alias: TextField",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 34,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 314,
+    "name": "Typography",
+    "implementation": "shared alias: Text",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 28,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 315,
+    "name": "WrapperLabel",
+    "implementation": "shared alias: FormControl",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Shared alias",
+    "documentedProps": 21,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 316,
+    "name": "ZoomControl",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 317,
+    "name": "ZoomSelect",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-controls.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 318,
+    "name": "CustomRowExpandByCell",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 319,
+    "name": "DataGrid",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 12,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 320,
+    "name": "DataGridToolbar",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 321,
+    "name": "DataGridWidget",
+    "implementation": "shared alias: DataGrid",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Shared alias",
+    "documentedProps": 12,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 322,
+    "name": "EventCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 323,
+    "name": "FeatureIntro",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 324,
+    "name": "Footer",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 325,
+    "name": "Header",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 326,
+    "name": "SideNav",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 327,
+    "name": "LeftNav",
+    "implementation": "shared alias: SideNav",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 328,
+    "name": "MRTGrid",
+    "implementation": "shared alias: DataGrid",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Shared alias",
+    "documentedProps": 12,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 329,
+    "name": "Pagination",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 5,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 330,
+    "name": "SelectWithCRUD",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 8,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 331,
+    "name": "SelectWithDataGrid",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 332,
+    "name": "Status",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 14,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 333,
+    "name": "StatusFilterBar",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 334,
+    "name": "Table",
+    "implementation": "shared alias: DataGrid",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Shared alias",
+    "documentedProps": 12,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 335,
+    "name": "TransferList",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 336,
+    "name": "TreeView",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 21,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 337,
+    "name": "VersionCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-data.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 338,
+    "name": "AttachmentPreviewModal",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 339,
+    "name": "Attachments",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 8,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 340,
+    "name": "DocumentRenderer",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 341,
+    "name": "ElectronicSignature",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 342,
+    "name": "ElectonicSignature",
+    "implementation": "shared alias: ElectronicSignature",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Shared alias",
+    "documentedProps": 6,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 343,
+    "name": "EmptyRecord",
+    "implementation": "shared alias: EmptyState",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Shared alias",
+    "documentedProps": 5,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 344,
+    "name": "EvidenceAndAttachments",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 345,
+    "name": "EvidenceUpload",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 346,
+    "name": "EvidenceUploadBar",
+    "implementation": "shared alias: EvidenceUpload",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Shared alias",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 347,
+    "name": "Flyout",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 348,
+    "name": "FlyoutErrorBoundary",
+    "implementation": "shared alias: ErrorBoundary",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Shared alias",
+    "documentedProps": 0,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 349,
+    "name": "Login",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 350,
+    "name": "RichTextEditor",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 6,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 351,
+    "name": "SmartCapture",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 352,
+    "name": "TaskList",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 353,
+    "name": "UploadFileList",
+    "implementation": "shared alias: AttachmentList",
+    "source": "packages/pulse/src/components/reference-workflows.tsx",
+    "review": "Shared alias",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 354,
+    "name": "AdornmentButton",
+    "implementation": "shared alias: IconButton",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Shared alias",
+    "documentedProps": 26,
+    "stories": 25,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 355,
+    "name": "AIFormBuilder",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 356,
+    "name": "AuditTrailComparison",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 357,
+    "name": "AvatarSplitGroup",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 358,
+    "name": "BreadcrumbLegendsPanel",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 359,
+    "name": "Canvas",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 360,
+    "name": "CollapsibleToggleSidePanel",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 361,
+    "name": "Configuration",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 362,
+    "name": "Create",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 9,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 363,
+    "name": "CRUD",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 364,
+    "name": "Dashboard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 365,
+    "name": "DataGridComparison",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 366,
+    "name": "DatahubDashboard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 367,
+    "name": "DatahubDahboard",
+    "implementation": "shared alias: DatahubDashboard",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Shared alias",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 368,
+    "name": "DraggableListItem",
+    "implementation": "shared alias: DraggableItem",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Shared alias",
+    "documentedProps": 15,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 369,
+    "name": "Edit",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 9,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 370,
+    "name": "FormPage",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 9,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 371,
+    "name": "ElectronicDataCapture",
+    "implementation": "shared alias: FormPage",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Shared alias",
+    "documentedProps": 9,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 372,
+    "name": "EntityDashboard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 373,
+    "name": "EvidenceFlyout",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 9,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 374,
+    "name": "FooterActionsPanel",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 375,
+    "name": "FreeflowDashboard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 376,
+    "name": "HeaderActionsPanel",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 377,
+    "name": "HighLighter",
+    "implementation": "shared alias: Highlighter",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Shared alias",
+    "documentedProps": 31,
+    "stories": 14,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 378,
+    "name": "Inventory",
+    "implementation": "shared alias: DataGrid",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Shared alias",
+    "documentedProps": 12,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 379,
+    "name": "ListingPage",
+    "implementation": "shared alias: DataGrid",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Shared alias",
+    "documentedProps": 12,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 380,
+    "name": "MetaData",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 381,
+    "name": "NavigationBar",
+    "implementation": "shared alias: BottomNavigation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Shared alias",
+    "documentedProps": 5,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 382,
+    "name": "PageBodyContentPanel",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 383,
+    "name": "PageNotFound",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 384,
+    "name": "Profile",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 385,
+    "name": "ProgressbarWithLabel",
+    "implementation": "shared alias: LinearProgressWithLabel",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 386,
+    "name": "RolesAndUser",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 387,
+    "name": "Section",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 388,
+    "name": "SidePanel",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 389,
+    "name": "StatusFilterTogglePanel",
+    "implementation": "shared alias: StatusFilterBar",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Shared alias",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 390,
+    "name": "StepperHeaderPanel",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 391,
+    "name": "SuggestionGroup",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 392,
+    "name": "SuggestionItem",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 10,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 393,
+    "name": "TabsStatusFilterPanel",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 394,
+    "name": "Taxonomy",
+    "implementation": "shared alias: TreeView",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Shared alias",
+    "documentedProps": 21,
+    "stories": 5,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 395,
+    "name": "TransferTasks",
+    "implementation": "shared alias: TransferList",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Shared alias",
+    "documentedProps": 7,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 396,
+    "name": "Workflow",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 397,
+    "name": "WorkspaceCard",
+    "implementation": "implementation",
+    "source": "packages/pulse/src/components/reference-patterns.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 398,
+    "name": "CostSharingCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 399,
+    "name": "DriverPassengerModeSelector",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 400,
+    "name": "DriverProfileCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 401,
+    "name": "DriverRatingCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 402,
+    "name": "DropOffPointCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 403,
+    "name": "EstimatedSavingsCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 404,
+    "name": "ExpenseSplitCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 405,
+    "name": "PassengerList",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 406,
+    "name": "PassengerProfileCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 407,
+    "name": "PassengerRatingCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 408,
+    "name": "PassengerRequestCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 8,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 409,
+    "name": "PaymentMethodCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 410,
+    "name": "PaymentStatus",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 6,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 411,
+    "name": "PaymentSummary",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 8,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 412,
+    "name": "PerSeatCost",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 413,
+    "name": "PickupPointCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 414,
+    "name": "ProfileCompletionCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 415,
+    "name": "RecurringRideCalendar",
+    "implementation": "shared alias: WeekdaySelector",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 416,
+    "name": "RideCancellationSheet",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 417,
+    "name": "RideCompletionCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 418,
+    "name": "RideCostBreakdown",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 419,
+    "name": "RideCostEstimator",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 420,
+    "name": "RideCostHistory",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 421,
+    "name": "RideCreationStepper",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 422,
+    "name": "RideEditSheet",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 423,
+    "name": "RideManagementCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 20,
+    "stories": 11,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 424,
+    "name": "RidePreferenceSelector",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 425,
+    "name": "RideReceipt",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 8,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 426,
+    "name": "RideRequestCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 427,
+    "name": "RideScheduleSelector",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 428,
+    "name": "RideSearchEmptyState",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 429,
+    "name": "RideStatusTracker",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 430,
+    "name": "RouteComparisonCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 431,
+    "name": "RouteMatchIndicator",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 432,
+    "name": "RouteSelectionCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 433,
+    "name": "SavedRouteCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 434,
+    "name": "SeatLayout",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 435,
+    "name": "UserAvailabilityIndicator",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 436,
+    "name": "UserPreferenceBadge",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 437,
+    "name": "VehicleCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 438,
+    "name": "VehicleInformationCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 439,
+    "name": "VehicleInsuranceCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 440,
+    "name": "VehicleSelector",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 441,
+    "name": "VehicleTypeSelector",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 442,
+    "name": "VehicleVerificationStatus",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 443,
+    "name": "VerifiedProfileBadge",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/rides.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 0,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 444,
+    "name": "BlockUserConfirmation",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 445,
+    "name": "ChangePickupPINSheet",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 446,
+    "name": "ChatBubble",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 447,
+    "name": "ChatComposer",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 448,
+    "name": "CommentCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 449,
+    "name": "CommutePreferenceCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 450,
+    "name": "RecurringRideCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 451,
+    "name": "CommuteScheduleCard",
+    "implementation": "shared alias: RecurringRideCard",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 452,
+    "name": "ContactActionSheet",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 453,
+    "name": "ConversationListItem",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 454,
+    "name": "EmergencyActionButton",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 455,
+    "name": "TrustedContactCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 456,
+    "name": "GroupMemberCard",
+    "implementation": "shared alias: TrustedContactCard",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 457,
+    "name": "MentionInput",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 458,
+    "name": "MessageAttachment",
+    "implementation": "shared alias: AttachmentCard",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 459,
+    "name": "MessageStatus",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 460,
+    "name": "NotificationCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 461,
+    "name": "NotificationGroup",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 462,
+    "name": "PickupPINDisplay",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 463,
+    "name": "PickupPINInput",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 464,
+    "name": "PrivateRideGroupCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 465,
+    "name": "QuickMessageSelector",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 466,
+    "name": "ReportUserSheet",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 467,
+    "name": "RideActivityTimeline",
+    "implementation": "shared alias: Timeline",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Shared alias",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 468,
+    "name": "RideAvailabilityIndicator",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 469,
+    "name": "RideFilterSheet",
+    "implementation": "shared alias: FilterSheet",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Shared alias",
+    "documentedProps": 9,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 470,
+    "name": "RideFrequencySelector",
+    "implementation": "shared alias: WeekdaySelector",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 471,
+    "name": "RideSafetyStatus",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 472,
+    "name": "RideSearchBar",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 473,
+    "name": "SafetyInformationCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 474,
+    "name": "ShareRideSheet",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 475,
+    "name": "SystemMessage",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 476,
+    "name": "UnreadMessageIndicator",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 477,
+    "name": "VehicleDocumentCard",
+    "implementation": "shared alias: AttachmentCard",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 478,
+    "name": "VehiclePhotoGallery",
+    "implementation": "shared alias: ImageGallery",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Shared alias",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 479,
+    "name": "VerificationStatusCard",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 480,
+    "name": "WeeklyRideSelector",
+    "implementation": "shared alias: WeekdaySelector",
+    "source": "packages/ride-components/src/coordination.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 481,
+    "name": "AreaChart",
+    "implementation": "implementation",
+    "source": "packages/charts/src/charts.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 482,
+    "name": "BarChart",
+    "implementation": "implementation",
+    "source": "packages/charts/src/charts.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 483,
+    "name": "ChartLegend",
+    "implementation": "implementation",
+    "source": "packages/charts/src/charts.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 484,
+    "name": "ChartTooltip",
+    "implementation": "implementation",
+    "source": "packages/charts/src/charts.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 485,
+    "name": "ProgressRing",
+    "implementation": "implementation",
+    "source": "packages/charts/src/charts.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 486,
+    "name": "CircularProgress",
+    "implementation": "shared alias: ProgressRing",
+    "source": "packages/charts/src/charts.tsx",
+    "review": "Shared alias",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 487,
+    "name": "DonutChart",
+    "implementation": "implementation",
+    "source": "packages/charts/src/charts.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 488,
+    "name": "HorizontalBarChart",
+    "implementation": "implementation",
+    "source": "packages/charts/src/charts.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 489,
+    "name": "LineChart",
+    "implementation": "implementation",
+    "source": "packages/charts/src/charts.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 490,
+    "name": "Sparkline",
+    "implementation": "shared alias: LineChart",
+    "source": "packages/charts/src/charts.tsx",
+    "review": "Shared alias",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 491,
+    "name": "StackedBarChart",
+    "implementation": "implementation",
+    "source": "packages/charts/src/charts.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 492,
+    "name": "TrendIndicator",
+    "implementation": "implementation",
+    "source": "packages/charts/src/charts.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 493,
+    "name": "BoxPlot",
+    "implementation": "implementation",
+    "source": "packages/charts/src/reference-charts.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 494,
+    "name": "ChartCard",
+    "implementation": "implementation",
+    "source": "packages/charts/src/reference-charts.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 7,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 495,
+    "name": "ChartStatusCard",
+    "implementation": "implementation",
+    "source": "packages/charts/src/reference-charts.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 496,
+    "name": "GanttChart",
+    "implementation": "implementation",
+    "source": "packages/charts/src/reference-charts.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 497,
+    "name": "GaugeChart",
+    "implementation": "implementation",
+    "source": "packages/charts/src/reference-charts.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 5,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 498,
+    "name": "HeatMap",
+    "implementation": "implementation",
+    "source": "packages/charts/src/reference-charts.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 499,
+    "name": "Histogram",
+    "implementation": "implementation",
+    "source": "packages/charts/src/reference-charts.tsx",
+    "review": "Catalogue-level review; declaration updated",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 500,
+    "name": "PieChart",
+    "implementation": "implementation",
+    "source": "packages/charts/src/reference-charts.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 501,
+    "name": "RadarChart",
+    "implementation": "implementation",
+    "source": "packages/charts/src/reference-charts.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 502,
+    "name": "ScatterChart",
+    "implementation": "implementation",
+    "source": "packages/charts/src/reference-charts.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 503,
+    "name": "ScorePlot",
+    "implementation": "implementation",
+    "source": "packages/charts/src/reference-charts.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 504,
+    "name": "AppearanceSettingsScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 8,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 505,
+    "name": "BookingConfirmationScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 506,
+    "name": "ChatScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 507,
+    "name": "CostSharingScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 508,
+    "name": "DriverDashboardScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 509,
+    "name": "ErrorScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 510,
+    "name": "RideDiscoveryScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 9,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 511,
+    "name": "HomeScreen",
+    "implementation": "shared alias: RideDiscoveryScreen",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Shared alias",
+    "documentedProps": 9,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 512,
+    "name": "LoginScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 513,
+    "name": "NotificationCenterScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 514,
+    "name": "OfflineScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 1,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 515,
+    "name": "OnboardingScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 516,
+    "name": "OTPVerificationScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 6,
+    "stories": 3,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 517,
+    "name": "PassengerDashboardScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 518,
+    "name": "PhoneVerificationScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 4,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 519,
+    "name": "ProfileScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 520,
+    "name": "RecurringRideManagementScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 521,
+    "name": "RideCreationScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 522,
+    "name": "RideHistoryScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 523,
+    "name": "RideRequestScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 4,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 524,
+    "name": "RideSearchResultsScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 525,
+    "name": "RouteSelectionScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 526,
+    "name": "SafetyCenterScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 527,
+    "name": "SettingsScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 528,
+    "name": "SplashScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 529,
+    "name": "TemplateShell",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 5,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 530,
+    "name": "UpcomingRidesScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 531,
+    "name": "VehicleManagementScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 3,
+    "stories": 1,
+    "sourceAvailable": true
+  },
+  {
+    "queue": 532,
+    "name": "VerificationScreen",
+    "implementation": "implementation",
+    "source": "packages/ride-components/src/templates.tsx",
+    "review": "Catalogue-level review",
+    "documentedProps": 2,
+    "stories": 3,
+    "sourceAvailable": true
+  }
+]

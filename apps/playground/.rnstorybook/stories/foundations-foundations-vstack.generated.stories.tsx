@@ -1,0 +1,706 @@
+import React from "react";
+import type { Meta, StoryObj } from "@storybook/react-native";
+import { getFixture } from "../../story-fixtures/catalog";
+import { InteractiveExample } from "../../story-fixtures/interactive";
+const meta = {
+  title: "Layouts/Structure/VStack",
+  id: "foundations-foundations-vstack",
+  component: getFixture("VStack").component,
+  args: {
+    ...{ direction: "column", density: "comfortable" },
+    ...getFixture("VStack").props,
+  },
+  argTypes: {
+    children: {
+      control: false,
+      description: "Content rendered inside the component.",
+      type: { name: "other", value: "React.ReactNode", required: false },
+      table: { type: { summary: "React.ReactNode" } },
+    },
+    gap: {
+      control: "number",
+      description: "Space between children, in logical points.",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    rowGap: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    columnGap: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    padding: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    paddingHorizontal: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    paddingVertical: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    paddingStart: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    paddingEnd: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    margin: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    marginHorizontal: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    marginVertical: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    marginStart: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    marginEnd: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    direction: {
+      control: "select",
+      options: ["row", "column", "row-reverse", "column-reverse"],
+      description: "",
+      type: {
+        name: "enum",
+        value: ["row", "column", "row-reverse", "column-reverse"],
+        required: false,
+      },
+      table: {
+        type: {
+          summary:
+            '"row" | "column" | "row-reverse" | "column-reverse" | undefined',
+        },
+        defaultValue: { summary: '"column"' },
+      },
+    },
+    align: {
+      control: "select",
+      options: ["center", "flex-start", "flex-end", "stretch", "baseline"],
+      description: "",
+      type: {
+        name: "enum",
+        value: ["center", "flex-start", "flex-end", "stretch", "baseline"],
+        required: false,
+      },
+      table: {
+        type: {
+          summary:
+            'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").FlexAlignType | undefined',
+        },
+      },
+    },
+    justify: {
+      control: "select",
+      options: [
+        "center",
+        "flex-start",
+        "flex-end",
+        "space-between",
+        "space-around",
+        "space-evenly",
+      ],
+      description: "",
+      type: {
+        name: "enum",
+        value: [
+          "center",
+          "flex-start",
+          "flex-end",
+          "space-between",
+          "space-around",
+          "space-evenly",
+        ],
+        required: false,
+      },
+      table: {
+        type: {
+          summary:
+            '"center" | "flex-start" | "flex-end" | "space-between" | "space-around" | "space-evenly" | undefined',
+        },
+      },
+    },
+    alignSelf: {
+      control: "select",
+      options: [
+        "auto",
+        "center",
+        "flex-start",
+        "flex-end",
+        "stretch",
+        "baseline",
+      ],
+      description: "",
+      type: {
+        name: "enum",
+        value: [
+          "auto",
+          "center",
+          "flex-start",
+          "flex-end",
+          "stretch",
+          "baseline",
+        ],
+        required: false,
+      },
+      table: {
+        type: {
+          summary:
+            '"auto" | import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").FlexAlignType | undefined',
+        },
+      },
+    },
+    wrap: {
+      control: "select",
+      options: ["wrap", "nowrap", "wrap-reverse"],
+      description: "",
+      type: {
+        name: "enum",
+        value: ["wrap", "nowrap", "wrap-reverse"],
+        required: false,
+      },
+      table: {
+        type: { summary: '"wrap" | "nowrap" | "wrap-reverse" | undefined' },
+      },
+    },
+    flex: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    grow: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    shrink: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    aspectRatio: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    overflow: {
+      control: "select",
+      options: ["visible", "hidden", "scroll"],
+      description: "",
+      type: {
+        name: "enum",
+        value: ["visible", "hidden", "scroll"],
+        required: false,
+      },
+      table: {
+        type: { summary: '"visible" | "hidden" | "scroll" | undefined' },
+      },
+    },
+    background: {
+      control: "select",
+      options: ["background", "surface", "elevated", "muted", "transparent"],
+      description: "Semantic surface fill; no border or blur is added.",
+      type: {
+        name: "enum",
+        value: ["background", "surface", "elevated", "muted", "transparent"],
+        required: false,
+      },
+      table: {
+        type: {
+          summary:
+            '"background" | "surface" | "elevated" | "muted" | "transparent" | undefined',
+        },
+      },
+    },
+    radius: {
+      control: "number",
+      description: "",
+      type: { name: "number", required: false },
+      table: { type: { summary: "number | undefined" } },
+    },
+    density: {
+      control: "select",
+      options: ["compact", "comfortable", "spacious"],
+      description:
+        "Preset child spacing; an explicit gap (including zero) takes precedence.",
+      type: {
+        name: "enum",
+        value: ["compact", "comfortable", "spacious"],
+        required: false,
+      },
+      table: {
+        type: { summary: "StackDensity | undefined" },
+        defaultValue: { summary: '"comfortable"' },
+      },
+    },
+    basis: {
+      control: false,
+      description: "",
+      type: {
+        name: "other",
+        value:
+          'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").DimensionValue | undefined',
+        required: false,
+      },
+      table: {
+        type: {
+          summary:
+            'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").DimensionValue | undefined',
+        },
+      },
+    },
+    width: {
+      control: false,
+      description: "",
+      type: {
+        name: "other",
+        value:
+          'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").DimensionValue | undefined',
+        required: false,
+      },
+      table: {
+        type: {
+          summary:
+            'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").DimensionValue | undefined',
+        },
+      },
+    },
+    height: {
+      control: false,
+      description: "",
+      type: {
+        name: "other",
+        value:
+          'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").DimensionValue | undefined',
+        required: false,
+      },
+      table: {
+        type: {
+          summary:
+            'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").DimensionValue | undefined',
+        },
+      },
+    },
+    minWidth: {
+      control: false,
+      description: "",
+      type: {
+        name: "other",
+        value:
+          'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").DimensionValue | undefined',
+        required: false,
+      },
+      table: {
+        type: {
+          summary:
+            'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").DimensionValue | undefined',
+        },
+      },
+    },
+    maxWidth: {
+      control: false,
+      description: "",
+      type: {
+        name: "other",
+        value:
+          'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").DimensionValue | undefined',
+        required: false,
+      },
+      table: {
+        type: {
+          summary:
+            'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").DimensionValue | undefined',
+        },
+      },
+    },
+    minHeight: {
+      control: false,
+      description: "",
+      type: {
+        name: "other",
+        value:
+          'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").DimensionValue | undefined',
+        required: false,
+      },
+      table: {
+        type: {
+          summary:
+            'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").DimensionValue | undefined',
+        },
+      },
+    },
+    maxHeight: {
+      control: false,
+      description: "",
+      type: {
+        name: "other",
+        value:
+          'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").DimensionValue | undefined',
+        required: false,
+      },
+      table: {
+        type: {
+          summary:
+            'import("C:/Users/Bharathsai.Inturi/Downloads/ORRB-Pulse-Expanded-Components/orrb-pulse/node_modules/react-native/types/index").DimensionValue | undefined',
+        },
+      },
+    },
+    responsive: {
+      control: false,
+      description:
+        "Viewport overrides: compact <360, medium >=600, expanded >=900.",
+      type: {
+        name: "other",
+        value:
+          'Partial<Record<"medium" | "compact" | "expanded", BoxLayout>> | undefined',
+        required: false,
+      },
+      table: {
+        type: {
+          summary:
+            'Partial<Record<"medium" | "compact" | "expanded", BoxLayout>> | undefined',
+        },
+      },
+    },
+    style: {
+      control: false,
+      description: "Additional native styles.",
+      type: { name: "other", value: "StyleProp<ViewStyle>", required: false },
+      table: {
+        category: "Advanced",
+        type: { summary: "StyleProp<ViewStyle>" },
+      },
+    },
+    testID: {
+      control: "text",
+      description: "Used to locate this view in end-to-end tests.",
+      type: { name: "string", required: false },
+      table: { category: "Advanced", type: { summary: "string | undefined" } },
+    },
+    onBlur: {
+      control: false,
+      description:
+        "Callback that is called when the view is blurred.\n\nNote: This will only be called if the view is focusable.",
+      type: {
+        name: "other",
+        value: "((e: BlurEvent) => void) | null | undefined",
+        required: false,
+      },
+      table: {
+        category: "Events",
+        type: { summary: "((e: BlurEvent) => void) | null | undefined" },
+      },
+    },
+    onFocus: {
+      control: false,
+      description:
+        "Callback that is called when the view is focused.\n\nNote: This will only be called if the view is focusable.",
+      type: {
+        name: "other",
+        value: "((e: FocusEvent) => void) | null | undefined",
+        required: false,
+      },
+      table: {
+        category: "Events",
+        type: { summary: "((e: FocusEvent) => void) | null | undefined" },
+      },
+    },
+    accessibilityActions: {
+      control: false,
+      description:
+        "Provides an array of custom actions available for accessibility.",
+      type: {
+        name: "other",
+        value:
+          "readonly Readonly<{ name: AccessibilityActionName | string; label?: string | undefined; }>[] | undefined",
+        required: false,
+      },
+      table: {
+        category: "Accessibility",
+        type: {
+          summary:
+            "readonly Readonly<{ name: AccessibilityActionName | string; label?: string | undefined; }>[] | undefined",
+        },
+      },
+    },
+    accessibilityLabel: {
+      control: "text",
+      description:
+        "Overrides the text that's read by the screen reader when the user interacts with the element. By default, the\nlabel is constructed by traversing all the children and accumulating all the Text nodes separated by space.",
+      type: { name: "string", required: false },
+      table: {
+        category: "Accessibility",
+        type: { summary: "string | undefined" },
+      },
+    },
+    accessibilityRole: {
+      control: "select",
+      options: [
+        "search",
+        "menu",
+        "alert",
+        "none",
+        "button",
+        "togglebutton",
+        "link",
+        "image",
+        "keyboardkey",
+        "text",
+        "adjustable",
+        "imagebutton",
+        "header",
+        "summary",
+        "checkbox",
+        "combobox",
+        "menubar",
+        "menuitem",
+        "progressbar",
+        "radio",
+        "radiogroup",
+        "scrollbar",
+        "spinbutton",
+        "switch",
+        "tab",
+        "tabbar",
+        "tablist",
+        "timer",
+        "list",
+        "toolbar",
+      ],
+      description:
+        "Accessibility Role tells a person using either VoiceOver on iOS or TalkBack on Android the type of element that is focused on.",
+      type: {
+        name: "enum",
+        value: [
+          "search",
+          "menu",
+          "alert",
+          "none",
+          "button",
+          "togglebutton",
+          "link",
+          "image",
+          "keyboardkey",
+          "text",
+          "adjustable",
+          "imagebutton",
+          "header",
+          "summary",
+          "checkbox",
+          "combobox",
+          "menubar",
+          "menuitem",
+          "progressbar",
+          "radio",
+          "radiogroup",
+          "scrollbar",
+          "spinbutton",
+          "switch",
+          "tab",
+          "tabbar",
+          "tablist",
+          "timer",
+          "list",
+          "toolbar",
+        ],
+        required: false,
+      },
+      table: {
+        category: "Accessibility",
+        type: { summary: "AccessibilityRole | undefined" },
+      },
+    },
+    accessibilityState: {
+      control: false,
+      description:
+        "Accessibility State tells a person using either VoiceOver on iOS or TalkBack on Android the state of the element currently focused on.",
+      type: {
+        name: "other",
+        value: "AccessibilityState | undefined",
+        required: false,
+      },
+      table: {
+        category: "Accessibility",
+        type: { summary: "AccessibilityState | undefined" },
+      },
+    },
+    accessibilityHint: {
+      control: "text",
+      description:
+        "An accessibility hint helps users understand what will happen when they perform an action on the accessibility element when that result is not obvious from the accessibility label.",
+      type: { name: "string", required: false },
+      table: {
+        category: "Accessibility",
+        type: { summary: "string | undefined" },
+      },
+    },
+    accessibilityValue: {
+      control: false,
+      description:
+        "Represents the current value of a component. It can be a textual description of a component's value, or for range-based components, such as sliders and progress bars,\nit contains range information (minimum, current, and maximum).",
+      type: {
+        name: "other",
+        value: "AccessibilityValue | undefined",
+        required: false,
+      },
+      table: {
+        category: "Accessibility",
+        type: { summary: "AccessibilityValue | undefined" },
+      },
+    },
+    accessibilityLiveRegion: {
+      control: "select",
+      options: ["none", "polite", "assertive"],
+      description:
+        "Indicates to accessibility services whether the user should be notified\nwhen this view changes. Works for Android API >= 19 only.",
+      type: {
+        name: "enum",
+        value: ["none", "polite", "assertive"],
+        required: false,
+      },
+      table: {
+        category: "Accessibility",
+        type: { summary: '"none" | "polite" | "assertive" | undefined' },
+      },
+    },
+  },
+  parameters: {
+    layout: "fullscreen",
+    pulseDocId: "foundations-foundations-vstack",
+    docs: {
+      description: {
+        component:
+          "Compatibility name for Stack. Uses the shared component implementation.",
+      },
+    },
+  },
+} satisfies Meta;
+export default meta;
+type Story = StoryObj<typeof meta>;
+export const Playground: Story = {
+  name: "Playground",
+  args: {},
+  render: (args) => <InteractiveExample name="VStack" args={args} />,
+  parameters: {
+    pulseUsage: {
+      name: "VStack",
+      fields: [{ name: "children", expression: "exampleNode" }],
+      explicit: [],
+      defaults: { direction: '"column"', density: '"comfortable"' },
+      imports:
+        'import { VStack } from "@orrb/pulse";\nimport { Text } from "@orrb/pulse";',
+      setup: "",
+      code: "<VStack><Text>Your morning commute</Text></VStack>",
+    },
+  },
+};
+export const Example1: Story = {
+  name: "Direction: Row",
+  args: { direction: "row" },
+  render: (args) => <InteractiveExample name="VStack" args={args} />,
+  parameters: {
+    pulseUsage: {
+      name: "VStack",
+      fields: [{ name: "children", expression: "exampleNode" }],
+      explicit: ["direction"],
+      defaults: { direction: '"column"', density: '"comfortable"' },
+      imports:
+        'import { VStack } from "@orrb/pulse";\nimport { Text } from "@orrb/pulse";',
+      setup: "",
+      code: '<VStack direction="row"><Text>Your morning commute</Text></VStack>',
+    },
+  },
+};
+export const Example2: Story = {
+  name: "Direction: Column",
+  args: { direction: "column" },
+  render: (args) => <InteractiveExample name="VStack" args={args} />,
+  parameters: {
+    pulseUsage: {
+      name: "VStack",
+      fields: [{ name: "children", expression: "exampleNode" }],
+      explicit: ["direction"],
+      defaults: { direction: '"column"', density: '"comfortable"' },
+      imports:
+        'import { VStack } from "@orrb/pulse";\nimport { Text } from "@orrb/pulse";',
+      setup: "",
+      code: '<VStack direction="column"><Text>Your morning commute</Text></VStack>',
+    },
+  },
+};
+export const Example3: Story = {
+  name: "Direction: Row-reverse",
+  args: { direction: "row-reverse" },
+  render: (args) => <InteractiveExample name="VStack" args={args} />,
+  parameters: {
+    pulseUsage: {
+      name: "VStack",
+      fields: [{ name: "children", expression: "exampleNode" }],
+      explicit: ["direction"],
+      defaults: { direction: '"column"', density: '"comfortable"' },
+      imports:
+        'import { VStack } from "@orrb/pulse";\nimport { Text } from "@orrb/pulse";',
+      setup: "",
+      code: '<VStack direction="row-reverse"><Text>Your morning commute</Text></VStack>',
+    },
+  },
+};
+export const Example4: Story = {
+  name: "Direction: Column-reverse",
+  args: { direction: "column-reverse" },
+  render: (args) => <InteractiveExample name="VStack" args={args} />,
+  parameters: {
+    pulseUsage: {
+      name: "VStack",
+      fields: [{ name: "children", expression: "exampleNode" }],
+      explicit: ["direction"],
+      defaults: { direction: '"column"', density: '"comfortable"' },
+      imports:
+        'import { VStack } from "@orrb/pulse";\nimport { Text } from "@orrb/pulse";',
+      setup: "",
+      code: '<VStack direction="column-reverse"><Text>Your morning commute</Text></VStack>',
+    },
+  },
+};

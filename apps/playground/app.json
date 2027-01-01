@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "ORRB Pulse Storybook",
+    "slug": "orrb-pulse-playground",
+    "version": "0.3.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "ios": { "bundleIdentifier": "com.orrb.pulse.playground" },
+    "android": { "package": "com.orrb.pulse.playground" },
+    "web": { "bundler": "metro", "output": "single" }
+  }
+}
