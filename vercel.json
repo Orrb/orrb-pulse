@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm ci --include=dev --no-audit --no-fund",
+  "buildCommand": "npm run storybook:build",
+  "outputDirectory": "apps/playground/storybook-web-dist",
+  "cleanUrls": true,
+  "trailingSlash": false
+}
